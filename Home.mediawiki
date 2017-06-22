@@ -1,7 +1,7 @@
 <table width="100%" border="0" cellspacing="0" cellpadding="0">
 <tr>
 <th><h2>Welcome to the JSR 355 (EC Merge) project</h2></th>
-<th> </th>
+<th>[[https://github.com/jcp-org/jsr355/blob/master/images/JCP-process-tiny.jpg ]] </th>
 </tr>
 </table>
 
