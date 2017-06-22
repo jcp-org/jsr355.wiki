@@ -1,0 +1,61 @@
+{|- border="1"
+!Date
+!Document
+|-
+| July 27 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-Final-no-num.pdf Final Draft of the Process Document (no line numbers)]
+|-
+| July 27 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-Final-clean.pdf Final Draft of the Process Document (clean)]
+|-
+| July 27 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-Final-redline.pdf Final Draft of the Process Document  (redline)]
+|-
+| July 24 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-EC-Standing-Rules-2.2-Final-no-num.pdf Final Draft of the Standing Rules (no line numbers)]
+|-
+| July 24 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-EC-Standing-Rules-2.2-Final-clean.pdf Final Draft of the Standing Rules (clean)]
+|-
+| July 24 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-EC-Standing-Rules-2.2-Final-redline.pdf Final Draft of theStanding Rules (redline)]
+|-
+| July 5 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/ChangesSincePublicReview.html Explanation of changes made since Public Review]
+|-
+| July 5 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-PFD-clean.pdf Proposed Final Draft of the Process Document (clean)]
+|-
+| July 5 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-PFD-redline.pdf Proposed Final Draft of the Process Document  (redline)]
+|-
+| July 5 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP_EC_Standing_Rules-PFD-clean.pdf Proposed Final Draft of the Standing Rules (clean)]
+|-
+| July 5 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP_EC_Standing_Rules-PFD-redline.pdf Proposed Final Draft of the Standing Rules (redline)]
+|-
+| May 4 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-PublicReview-clean.pdf Process Document for Public Review (clean)]
+|-
+| May 4 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-PublicReview-redline.pdf Process Document for Public Review (redline)]
+|-
+| May 4 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-EC-Standing-Rules-PublicReview-clean.pdf Standing Rules for Public Review(clean)]
+|-
+| May 4 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-EC-Standing-Rules-PublicReview-redline.pdf Standing Rules  for Public Review (redline)]
+|-
+| March 7 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-EC-Standing-Rules-07MAR2012-clean.pdf Standing Rules (clean)]
+|-
+| March 7 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-EC-Standing-Rules-07MAR2012-redline.pdf Standing Rules (redline)]
+|-
+| March 6 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-06MAR2012-clean.pdf Process Document (clean)]
+|-
+| March 6 2012
+| [ https://github.com/jcp-org/jsr355/tree/master/files/Working%20documents/JCP-2.9-06MAR2012-redline.pdf Process Document (redline)]
+|}
