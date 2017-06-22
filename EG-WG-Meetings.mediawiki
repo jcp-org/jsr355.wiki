@@ -12,18 +12,18 @@
 |-
 | March 6 2012 teleconference
 |  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/EC-merge-March.pdf EC-merge status]
-|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/6-March-2012-minutes.html Minutes of March 6 2012 Expert Group meeting]
+|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/6-March-2012-minutes.md Minutes of March 6 2012 Expert Group meeting]
 |-
 | February 7 2012 teleconference
 |  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/EC-merge-February.pdf EC-merge presentation]
-|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/Feb-7-2012--minutes.html Minutes of February 7 2012 Expert Group meeting]
+|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/Feb-7-2012--minutes.md Minutes of February 7 2012 Expert Group meeting]
 |-
 | January 10 2012 teleconference
 |  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/EC-merge-January.pdf EC-merge presentation]
-<br/>  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/EC-merge-JSR.html Draft of JSR submission]
-|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/Jan-2012-WG-minutes.html Minutes of January 10 2012 Working Group meeting]
+<br/>  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/EC-merge-JSR.md Draft of JSR submission]
+|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/Jan-2012-WG-minutes.md Minutes of January 10 2012 Working Group meeting]
 |-
 | December 2011 teleconferences
 | 
-|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/JCP.next-December-2011-Minutes.html Minutes of December 2011 Working Group meetings]
+|  [https://github.com/jcp-org/jsr355/tree/master/files/Meeting%20Materials/JCP.next-December-2011-Minutes.md Minutes of December 2011 Working Group meetings]
 }
